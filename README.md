@@ -437,19 +437,10 @@ Bhattacharya, A.; Dewangan, P (2026).
 Psychological Assessment Toolkit: Python-based toolkit for administering psychological questionnaires
 https://github.com/BhattacharyaArijit/psychology-assessment-toolkit.
 
-## BibTeX version:
-
-@software{bhattacharya_psych_toolkit_2026,
-  author = {Bhattacharya, Arijit}, {Dewangan, Parmeshwar},
-  title = {Psychological Assessment Toolkit},
-  year = {2026},
-  url = {https://github.com/BhattacharyaArijit/psychology-assessment-toolkit},
-  note = {Python-based toolkit for administering psychological questionnaires}
-}
 ## Contribution
 
-Arijit Bhattacharya, Ashoka University
-Parmeshwar Dewangan, Ashoka University
+- Arijit Bhattacharya, Ashoka University
+- Parmeshwar Dewangan, Ashoka University
 
 ## Collaboration
 
