@@ -433,36 +433,27 @@ Researchers are free to modify and extend the toolkit for academic or research p
 
 ## Citation
 
-Bhattacharya, A. (2026).
-Psychological Assessment Toolkit: A modular Python system
-for administering psychological questionnaires.
+Bhattacharya, A.; Dewangan, P (2026).
+Psychological Assessment Toolkit: Python-based toolkit for administering psychological questionnaires
 https://github.com/BhattacharyaArijit/psychology-assessment-toolkit.
 
 ## BibTeX version:
 
 @software{bhattacharya_psych_toolkit_2026,
-  author = {Bhattacharya, Arijit},
+  author = {Bhattacharya, Arijit}, {Dewangan, Parmeshwar},
   title = {Psychological Assessment Toolkit},
   year = {2026},
   url = {https://github.com/BhattacharyaArijit/psychology-assessment-toolkit},
   note = {Python-based toolkit for administering psychological questionnaires}
 }
+## Contribution
 
-## Contribution and Collaboration
+Arijit Bhattacharya, Ashoka University
+Parmeshwar Dewangan, Ashoka University
+
+## Collaboration
 
 Contributions and collaborations are welcome. This project is intended to grow as an open, research-oriented toolkit for administering psychological questionnaires and behavioral assessments. If you are interested in collaborating, contributing code, or using this toolkit for research projects, please feel free to reach out.
-
-**Contact:**
-Arijit Bhattacharya
-Ph.D. Candidate, Department of Psychology and Cognitive Sciences
-Ashoka University
-
-[arijit.bhattacharya_phd23@ashoka.edu.in](mailto:arijit.bhattacharya_phd23@ashoka.edu.in)
-
-Before submitting major changes, it is recommended to first open an issue describing the proposed feature or improvement so that it can be discussed and aligned with the project roadmap.
-
-
-
 
 #### Research Use & Ethics Disclaimer
 
@@ -478,8 +469,7 @@ Users of this toolkit are **solely responsible** for ensuring that they:
 
 The author of this toolkit **does not provide authorization to use any psychological instruments included as examples**, and **assumes no responsibility or liability for the misuse of copyrighted or restricted questionnaires**.
 
-This toolkit simply provides a **technical platform for digital administration of assessments** and should be treated as a **software tool rather than a source of licensed psychological instruments**.
-
+This toolkit provides a **technical platform for digital administration of assessments** and should be treated as a **software tool rather than a source of licensed psychological instruments**.
 
 
 ## Clinical Use Disclaimer
@@ -489,5 +479,4 @@ This software is provided **for research and educational purposes only**.
 The Psychological Assessment Toolkit is **not intended to be used as a clinical diagnostic tool**, nor should it be used to make medical, psychological, or treatment decisions. Any interpretation of questionnaire results must be performed by **qualified professionals using appropriate clinical judgment and validated assessment procedures**.
 
 The author of this toolkit **assumes no responsibility for clinical decisions, diagnoses, or treatments** based on the use of this software.
-
 
